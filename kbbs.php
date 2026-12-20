@@ -552,7 +552,7 @@ if ($__items) {
   さらに管理画面には、投稿した会社のURLと本人確認済みメールが一覧されるので、<b>設置するだけで見込み客との接点リストが育ちます</b>。</p>
   <p style="margin-top:12px"><a href="https://kappstore.exbridge.jp/app.php?id=4bd9a6f3f99cdc05"
      style="display:inline-block;background:linear-gradient(135deg,var(--teal-l),var(--teal-d));color:#fff;font-weight:900;font-size:14.5px;text-decoration:none;border-radius:999px;padding:11px 26px"
-     onclick="if(window.gtag)gtag('event','product_click',{item:'kbbs-product',source:location.pathname})">🛍️ Kurage App Store で見る（買い切り55,000円・ソース同梱）</a></p>
+     onclick="if(window.gtag)gtag('event','product_click',{item:'kbbs-product',source:location.pathname})">🛍️ Kurage App Store で見る（買い切り110,000円・ソース同梱）</a></p>
 </div>
 
 <div class="card" style="margin-top:26px;background:#eef7f6;border-color:#cfe6e2;font-size:13px">
