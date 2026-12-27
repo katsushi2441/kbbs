@@ -558,7 +558,7 @@ if ($__items) {
 <div class="card" style="margin-top:26px;background:#eef7f6;border-color:#cfe6e2;font-size:13px">
   <b>運営:</b> 株式会社エクスブリッジ（名古屋のAIシステム開発会社）。
   この掲示板は1ファイルPHP・DB不要の自社開発です。
-  AI活用の情報交換は<a href="https://kurage.exbridge.jp/nagoya-ai-study.php?ref=kbbs" style="color:var(--teal);font-weight:700">名古屋AI経営勉強会</a>、
+  AI活用の情報交換は<a href="https://kurage.exbridge.jp/nagoya-ai-study.php?ref=kbbs" style="color:var(--teal);font-weight:700">X-Direct Kurage Mind AI倶楽部</a>、
   業務システムのご相談は<a href="https://kurage.exbridge.jp/chat.php?ref=kbbs" style="color:var(--teal);font-weight:700">無料AI相談</a>へ。
 </div>
 <?php endif; ?>
